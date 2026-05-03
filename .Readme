@@ -1,0 +1,10 @@
+1. Split the program into functions
+a. get_Student_data()
+b. calculate_average(score)
+c. display_results(name, score, grade)
+
+2. Split the program into multiple files(modules)
+a. input_module.py
+b. logic_module.py
+c. output_module.py
+d. main.py
